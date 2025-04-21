@@ -18,5 +18,5 @@ export default defineEventHandler(async (event) => {
     })
   }
 
-  return data
+  return { cart: data }
 })

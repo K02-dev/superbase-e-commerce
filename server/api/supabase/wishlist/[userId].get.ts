@@ -15,5 +15,5 @@ export default defineEventHandler(async (event) => {
       statusMessage: error.message,
     })
   }
-  return data
+  return { wishlist: data }
 })
